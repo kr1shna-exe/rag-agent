@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    @apply text-[#cdd6f4] bg-[#181825] font-sans;
+  }
+
+  body {
+    @apply m-0 p-0;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #313244 transparent;
+  }
+}

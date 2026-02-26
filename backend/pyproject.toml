@@ -1,0 +1,24 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Enterprise Hybrid Data Agent backend"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "langchain",
+    "langchain-google-genai",
+    "langchain-openai",
+    "langchain-groq",
+    "langchain-experimental",
+    "langchain-community",
+    "langgraph",
+    "chromadb",
+    "sqlalchemy",
+    "pydantic",
+    "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+include = ["*"]
